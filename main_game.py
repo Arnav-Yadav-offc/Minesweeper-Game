@@ -34,18 +34,18 @@ class Board:
         print("\t\t\tMine Sweeper\n")
             
         '''Printing the top numbers'''
-        print("    ", end="")
+        print("     ", end="")
         for i in range(numcolumns):
-            print(i+1, '', end=" ")
+            print(i+1, '', end="")
         print()        
         ''''''
 
         '''Printing the main board + side numbers'''
-        print("  +", numcolumns * "---", "+")
+        print("   +", numcolumns * "--", "+")
 
         for i in range(numrows): 
-            print(i+1, " |") 
-        print("  +", numcolumns * "---", "+")
+            print(i+1, " |", numcolumns * '  ', "|") 
+        print("   +", numcolumns * "--", "+")
         ''' '''
 
 board = Board
